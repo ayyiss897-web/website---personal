@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Edukasi: Pendidikan Indonesia 2025</title>
+  <style>
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --accent:#0f4c81; /* deep blue */
+      --accent-2:#ff7fbf; /* soft pink */
+      --muted:#6b7280;
+      --glass:rgba(255,255,255,0.7);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef6ff);color:#102a43}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;background:transparent}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    nav a{margin-left:14px;text-decoration:none;color:var(--accent);font-weight:600}
+    main{max-width:1100px;margin:26px auto;padding:20px}
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:28px;align-items:center}
+    .card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 8px 30px rgba(16,42,67,0.06)}
+    h1{font-size:28px;margin:0 0 10px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .stats{display:flex;gap:12px;margin-top:16px}
+    .stat{padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(15,76,129,0.06),rgba(255,127,191,0.03));flex:1}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .section{margin-top:24px}
+    footer{max-width:1100px;margin:36px auto;padding:20px;color:var(--muted);font-size:14px}
+    /* responsive */
+    @media (max-width:960px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:repeat(1,1fr)}}
+    /* simple interactive tabs */
+    .tabs{display:flex;gap:8px;margin-top:12px}
+    .tab{cursor:pointer;padding:8px 12px;border-radius:10px;background:#f3f6fb}
+    .tab.active{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white}
+    .resource-list{list-style:none;padding:0;margin:0}
+    .resource-list li{padding:10px 8px;border-bottom:1px solid #f1f5f9}
+    .badge{display:inline-block;padding:6px 8px;border-radius:8px;background:#f7f9fc;font-weight:600;color:var(--accent)}
+    .highlight{color:var(--accent-2);font-weight:700}
+    .nav-mobile{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">EDU</div>
+      <div>
+        <div style="font-weight:700">Edukasi Indonesia 2025</div>
+        <div style="font-size:13px;color:var(--muted)">Sumber ringkas, jelas, dan praktis</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#kebijakan">Kebijakan 2025</a>
+      <a href="#tantangan">Tantangan</a>
+      <a href="#solusi">Solusi & Praktik</a>
+      <a href="#sumber">Sumber</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="card">
+        <h1>Pendidikan Indonesia — kondisi & arah: 2025</h1>
+        <p class="lead">Ringkasan praktis tentang kebijakan, data, tantangan, dan langkah yang dapat diterapkan oleh guru, kepala sekolah, orang tua, dan pembuat kebijakan.</p>
+        <div class="stats">
+          <div class="stat">
+            <div style="font-size:13px;color:var(--muted)">Anggaran Pendidikan (APBN 2025)</div>
+            <div style="font-size:18px;font-weight:700">Rp724,3T</div>
+          </div>
+          <div class="stat">
+            <div style="font-size:13px;color:var(--muted)">Fokus Kurikulum</div>
+            <div style="font-size:18px;font-weight:700">Kurikulum Merdeka & Pembelajaran Deep Learning</div>
+          </div>
+          <div class="stat">
+            <div style="font-size:13px;color:var(--muted)">Jumlah Sekolah (2024/2025)</div>
+            <div style="font-size:18px;font-weight:700">~439.000</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div style="display:flex;align-items:center;justify-content:space-between">
+            <div>
+              <div style="font-weight:700">Apa yang akan kamu temukan di sini</div>
+              <div style="color:var(--muted);margin-top:6px">Penjelasan kebijakan, data ringkas, tantangan nyata di lapangan, dan praktik yang bisa langsung diterapkan.</div>
+            </div>
+            <div style="text-align:right">
+              <div class="badge">Untuk pelajar • guru • orang tua</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Sorotan</h3>
+        <ul class="resource-list">
+          <li><strong>Kurikulum:</strong> Penguatan kompetensi mendalam dan karakter.</li>
+          <li><strong>Digital:</strong> Digitalisasi jadi peluang — tapi masih ada kesenjangan akses.</li>
+          <li><strong>Pendanaan:</strong> Komitmen anggaran 20% APBN untuk pendidikan.</li>
+        </ul>
+
+        <div style="margin-top:12px">
+          <div style="font-weight:700;margin-bottom:6px">Navigasi cepat</div>
+          <div class="tabs">
+            <div class="tab" onclick="scrollToId('kebijakan')">Kebijakan</div>
+            <div class="tab" onclick="scrollToId('tantangan')">Tantangan</div>
+            <div class="tab" onclick="scrollToId('solusi')">Solusi</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="kebijakan" class="section card">
+      <h2>Kebijakan & Peraturan 2025</h2>
+      <p style="color:var(--muted)">Ringkasan peraturan utama dan arah kebijakan yang berlaku untuk tahun ajaran 2025/2026.</p>
+
+      <article style="margin-top:12px">
+        <h3 style="margin-bottom:6px">Kurikulum dan regulasi</h3>
+        <p>Kementerian menguatkan kebijakan <span class="highlight">Kurikulum Merdeka</span> dan menerbitkan Peraturan Menteri terkait penyesuaian untuk tahun ajaran 2025/2026. Intinya: kurikulum dirancang lebih ramping untuk memberi ruang pengembangan kompetensi mendalam dan penguatan karakter siswa.</p>
+        <p style="color:var(--muted);font-size:14px">Catatan praktis: kepala sekolah dan guru harus membaca lampiran peraturan terbaru untuk mengetahui perubahan alokasi jam pelajaran serta muatan wajib pada satuan pendidikan.</p>
+      </article>
+
+      <article style="margin-top:12px">
+        <h3 style="margin-bottom:6px">Pendanaan dan prioritas</h3>
+        <p>Pemerintah mempertahankan alokasi anggaran pendidikan yang besar pada APBN 2025, bagian dari upaya mewujudkan keterjangkauan dan pemerataan layanan pendidikan.</p>
+        <ul style="color:var(--muted);margin-top:6px">
+          <li>Peningkatan dukungan untuk infrastruktur digital di sekolah prioritas.</li>
+          <li>Subsidi dan beasiswa untuk kelompok rentan.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="tantangan" class="section">
+      <div class="card">
+        <h2>Tantangan Nyata di Lapangan</h2>
+        <p style="color:var(--muted)">Beberapa masalah yang sering muncul di berbagai daerah.</p>
+        <div class="grid" style="margin-top:12px">
+          <div class="card">
+            <h4 style="margin:6px 0">Kesenjangan Akses</h4>
+            <p style="color:var(--muted);font-size:14px">Perbedaan penetrasi internet dan fasilitas antar wilayah kota-pedesaan menghambat pembelajaran digital.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin:6px 0">Kualitas Pendidik</h4>
+            <p style="color:var(--muted);font-size:14px">Masih ada kebutuhan pelatihan bagi guru agar mampu mengadopsi metode pembelajaran berbasis proyek dan teknologi.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin:6px 0">Infrastruktur & Sanitasi</h4>
+            <p style="color:var(--muted);font-size:14px">Ruang kelas, laboratorium, dan fasilitas sanitasi perlu perbaikan di beberapa wilayah.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solusi" class="section card">
+      <h2>Solusi & Praktik Baik</h2>
+      <p style="color:var(--muted)">Langkah-langkah yang bisa dilakukan oleh sekolah, guru, orang tua, dan pembuat kebijakan.</p>
+
+      <ol style="margin-top:12px">
+        <li><strong>Pelatihan guru terfokus:</strong> jadwalkan pelatihan singkat (microlearning) tentang asesmen otentik dan integrasi teknologi.</li>
+        <li><strong>Pembelajaran berbasis proyek:</strong> implementasikan project kecil setiap semester yang menilai keterampilan abad 21.</li>
+        <li><strong>Kolaborasi komunitas:</strong> libatkan alumni dan dunia usaha untuk dukungan fasilitas dan magang siswa.</li>
+        <li><strong>Pemanfaatan sumber belajar bebas hak cipta:</strong> gunakan OER dan sumber lokal yang relevan secara kontekstual.</li>
+      </ol>
+
+      <div style="margin-top:12px;color:var(--muted)">Setiap solusi disertai contoh langkah implementasi yang sederhana agar bisa langsung dicoba oleh sekolah berskala kecil.</div>
+    </section>
+
+    <section id="sumber" class="section card">
+      <h2>Sumber & Bacaan Lanjutan</h2>
+      <p style="color:var(--muted)">Daftar ringkas dokumen resmi dan publikasi yang berguna untuk pendalaman.</p>
+      <ul>
+        <li>Statistik resmi dari Badan Pusat Statistik (BPS) terkait jumlah sekolah dan peserta didik (2024/2025).</li>
+        <li>Dokumen APBN & Nota Keuangan (ringkasan angka anggaran pendidikan 2025).</li>
+        <li>Peraturan Menteri Pendidikan terkait kurikulum (Peraturan 2025).</li>
+      </ul>
+
+      <p style="margin-top:12px;color:var(--muted)">Catatan: Untuk keperluan akademik atau penulisan kebijakan, mohon rujuk dokumen resmi kementerian dan BPS yang terbit terbaru—halaman ini menyediakan ringkasan, bukan salinan dokumen hukum.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center">
+      <div>© Edukasi Indonesia 2025 — dibuat untuk kebutuhan edukasi dan sosialisasi.</div>
+      <div style="color:var(--muted)">Versi: 1.0</div>
+    </div>
+  </footer>
+
+  <script>
+    function scrollToId(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
